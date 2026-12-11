@@ -78,3 +78,4 @@ Set `ORDERLAB_SKIP_PYTHON_INTEGRATION=1` to skip live TS→Python tests. Legacy 
 ## Domain packages
 
 TypeScript `@orderkit/domain` is documented in [`apps/typescript/packages/domain/README.md`](apps/typescript/packages/domain/README.md). Runtime pricing uses Python; TS domain remains the Node tool corpus.
+#dummy
